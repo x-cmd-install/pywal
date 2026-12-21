@@ -1,34 +1,27 @@
-- repo: pypi
+- repo: nix_stable_25_05
   srcname: pywal
-  binname: pywal
-  visiblename: pywal
-  version: 3.8.15
-  origversion: null
-  status: newest
-  summary: Generate and change color-schemes on the fly
-  maintainers:
-    - dylan.araps@gmail.com
-- repo: slackbuilds
-  srcname: python/pywal
-  visiblename: python/pywal
-  version: 3.1.0
-  origversion: null
-  status: outdated
-  categories:
-    - python
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: pywal
-  binname: pywal
   visiblename: pywal
   version: 3.3.0
-  origversion: 3.3.0_8
+  origversion: null
   status: outdated
-  summary: Generate and change colorschemes on the fly
+  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
   maintainers:
-    - xyuusha@paranoici.org
+    - fresheyeball@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: python312Packages.pywal
+  visiblename: python3.12-pywal
+  version: 3.3.0
+  origversion: null
+  status: outdated
+  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
+  maintainers:
+    - fresheyeball@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python312Packages
 - repo: alpine_3_18
   subrepo: community
   srcname: py3-pywal
@@ -394,30 +387,6 @@
   categories:
     - python312Packages
 - repo: nix_stable_25_05
-  srcname: python313Packages.pywal
-  visiblename: python3.13-pywal
-  version: 3.3.0
-  origversion: null
-  status: outdated
-  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
-  maintainers:
-    - fresheyeball@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_stable_25_05
-  srcname: pywal
-  visiblename: pywal
-  version: 3.3.0
-  origversion: null
-  status: outdated
-  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
-  maintainers:
-    - fresheyeball@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
   srcname: python312Packages.pywal
   visiblename: python3.12-pywal
   version: 3.3.0
@@ -430,6 +399,19 @@
     - MIT
   categories:
     - python312Packages
+- repo: nix_stable_25_05
+  srcname: python313Packages.pywal
+  visiblename: python3.13-pywal
+  version: 3.3.0
+  origversion: null
+  status: outdated
+  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
+  maintainers:
+    - fresheyeball@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
 - repo: nix_stable_25_11
   srcname: python313Packages.pywal
   visiblename: python3.13-pywal
@@ -454,16 +436,26 @@
     - fresheyeball@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: python312Packages.pywal
-  visiblename: python3.12-pywal
-  version: 3.3.0
+- repo: pypi
+  srcname: pywal
+  binname: pywal
+  visiblename: pywal
+  version: 3.8.15
   origversion: null
-  status: outdated
-  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
+  status: newest
+  summary: Generate and change color-schemes on the fly
   maintainers:
-    - fresheyeball@gmail.com
+    - dylan.araps@gmail.com
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: pywal
+  binname: pywal
+  visiblename: pywal
+  version: 3.3.0
+  origversion: 3.3.0_8
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - xyuusha@paranoici.org
   licenses:
     - MIT
-  categories:
-    - python312Packages
