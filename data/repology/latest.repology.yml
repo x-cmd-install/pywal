@@ -1,16 +1,4 @@
-- repo: vaur
-  srcname: python-pywal
-  binname: python-pywal
-  visiblename: python-pywal
-  version: 3.3.0
-  origversion: 3.3.0-11
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - fallback-mnt-vaur@repology
-  licenses:
-    - MIT
-- repo: vaur
+- repo: aur
   srcname: pywal-git
   binname: pywal-git
   visiblename: pywal-git
@@ -20,251 +8,6 @@
   summary: Generate and change color-schemes on the fly.
   maintainers:
     - eclairevoyant@aur
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r6
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - justin.berthault@zaclys.net
-  licenses:
-    - MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r6
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - justin.berthault@zaclys.net
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r6
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - justin.berthault@zaclys.net
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r6
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - justin.berthault@zaclys.net
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r8
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r8
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: pywal
-  visiblename: pywal
-  version: 3.3.0
-  origversion: null
-  status: outdated
-  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
-  maintainers:
-    - fresheyeball@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r8
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r8
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r9
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r9
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r9
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r9
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r10
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r10
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r10
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_3_25
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r10
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal
-  visiblename: py3-pywal
-  version: 3.3.0
-  origversion: 3.3.0-r10
-  status: outdated
-  summary: Generate and change colorschemes on the fly
-  maintainers:
-    - wpsinatra@gmail.com
-  licenses:
-    - MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: py3-pywal
-  binname: py3-pywal-pyc
-  visiblename: py3-pywal-pyc
-  version: 3.3.0
-  origversion: 3.3.0-r10
-  status: outdated
-  summary: Precompiled Python bytecode for py3-pywal
-  maintainers:
-    - wpsinatra@gmail.com
   licenses:
     - MIT
 - repo: aosc
@@ -291,7 +34,124 @@
     - fallback-mnt-aur@repology
   licenses:
     - MIT
-- repo: aur
+- repo: alpine_3_18
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r6
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - justin.berthault@zaclys.net
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r6
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - justin.berthault@zaclys.net
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r6
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - justin.berthault@zaclys.net
+  licenses:
+    - MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r6
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - justin.berthault@zaclys.net
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r8
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r8
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r8
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r8
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r9
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
   srcname: pywal-git
   binname: pywal-git
   visiblename: pywal-git
@@ -301,6 +161,123 @@
   summary: Generate and change color-schemes on the fly.
   maintainers:
     - eclairevoyant@aur
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r9
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r9
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r9
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r10
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r10
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r10
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r10
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal
+  visiblename: py3-pywal
+  version: 3.3.0
+  origversion: 3.3.0-r11
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - wpsinatra@gmail.com
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: py3-pywal
+  binname: py3-pywal-pyc
+  visiblename: py3-pywal-pyc
+  version: 3.3.0
+  origversion: 3.3.0-r11
+  status: outdated
+  summary: Precompiled Python bytecode for py3-pywal
+  maintainers:
+    - wpsinatra@gmail.com
   licenses:
     - MIT
 - repo: freebsd
@@ -386,6 +363,30 @@
     - MIT
   categories:
     - python312Packages
+- repo: nix_stable_24_11
+  srcname: pywal
+  visiblename: pywal
+  version: 3.3.0
+  origversion: null
+  status: outdated
+  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
+  maintainers:
+    - fresheyeball@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: python312Packages.pywal
+  visiblename: python3.12-pywal
+  version: 3.3.0
+  origversion: null
+  status: outdated
+  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
+  maintainers:
+    - fresheyeball@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python312Packages
 - repo: nix_stable_25_05
   srcname: python313Packages.pywal
   visiblename: python3.13-pywal
@@ -410,7 +411,7 @@
     - fresheyeball@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
+- repo: nix_stable_25_11
   srcname: python312Packages.pywal
   visiblename: python3.12-pywal
   version: 3.3.0
@@ -447,19 +448,6 @@
     - fresheyeball@gmail.com
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: python312Packages.pywal
-  visiblename: python3.12-pywal
-  version: 3.3.0
-  origversion: null
-  status: outdated
-  summary: Generate and change colorschemes on the fly. A 'wal' rewrite in Python 3
-  maintainers:
-    - fresheyeball@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python312Packages
 - repo: pypi
   srcname: pywal
   binname: pywal
@@ -470,6 +458,18 @@
   summary: Generate and change color-schemes on the fly
   maintainers:
     - dylan.araps@gmail.com
+- repo: vaur
+  srcname: python-pywal
+  binname: python-pywal
+  visiblename: python-pywal
+  version: 3.3.0
+  origversion: 3.3.0-11
+  status: outdated
+  summary: Generate and change colorschemes on the fly
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: pywal
