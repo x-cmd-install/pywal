@@ -32,9 +32,9 @@ Overall score: **4.2 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -49,7 +49,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,048 · **Forks**: 353 · **Open issues**: 544 · **Contributors**: 50
+- **Stars**: 9,047 · **Forks**: 354 · **Open issues**: 544 · **Contributors**: 50
 
 ## Totals (cumulative)
 
@@ -59,27 +59,18 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [3.3.0.tar.gz.asc](https://github.com/dylanaraps/pywal/releases/download/3.3.0/3.3.0.tar.gz.asc) | 488 B | `other` |
-
-## Distribution status
-
-Reported by **39** distros on [repology.org](https://repology.org/project/pywal). **1** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Void | `3.3.0` | ⚠️ outdated |
-| Alpine edge | `3.3.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +81,4 @@ Install metadata for pywal lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:08:13Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:13:53Z._
